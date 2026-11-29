@@ -1,13 +1,9 @@
 ---
 layout: default
-title: Home
+title: About
 ---
-<h1>Hi, I'm Priyam.</h1>
-<p>This is my little corner of the internet — a place to write, think, and keep track of ideas worth returning to.</p>
-<h2>Recent writing</h2>
-{% for post in site.posts limit:5 %}
-<p><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <small>{{ post.date | date: "%b %Y" }}</small></p>
-{% else %}
-<p>Writing will appear here soon.</p>
-{% endfor %}
-<p><a href="{{ '/writing/' | relative_url }}">All writing →</a></p>
+<p>Hello,</p>
+<p>I'm Priyam. I live in Bangalore, India. Strangely, a lot of people, including ChatGPT and Claude, mistake me for a man, but I have the good fortune of having two X chromosomes.</p>
+<p>I love startups. My current obsession is making the world a safer place, and fortunately, that is what I get to do at Bureau by providing fraud prevention and security infrastructure.</p>
+<p>Previously, I've donned the avatar of a lawyer.</p>
+<p>Personally, curiosity and humour are what guide me through life. This website is a small attempt at writing a lot more.</p>
