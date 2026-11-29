@@ -1,4 +1,18 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{{ page.title | escape }} · {{ site.title | escape }}</title><link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}"></head>
-<body><header><a class="brand" href="{{ '/' | relative_url }}">Priyam Agarwal</a><nav aria-label="Main navigation"><a href="{{ '/' | relative_url }}" {% if page.title == 'About' %}aria-current="page"{% endif %}>about</a><a href="{{ '/writing/' | relative_url }}" {% if page.title == 'Writing' %}aria-current="page"{% endif %}>writing</a></nav></header>
-<main>{{ content }}</main><footer><a href="https://x.com/priyam171">Twitter</a><a href="https://www.linkedin.com/in/priyam-agarwal-698687a5/">LinkedIn</a><a href="https://substack.com/@pursuitofinterestingness">Substack</a></footer></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title == 'Home' %}{{ site.title | escape }}{% else %}{{ page.title | escape }} · {{ site.title | escape }}{% endif %}</title>
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body>
+<header><a class="brand" href="{{ '/' | relative_url }}">Priyam Agarwal</a><nav aria-label="Main navigation"><a href="{{ '/writing/' | relative_url }}"{% if page.title == 'Writing' %} aria-current="page"{% endif %}>Writing</a></nav></header>
+<main>{{ content }}</main>
+<footer class="social" aria-label="Social links">
+<a href="https://x.com/priyam171"><svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-5-7.3L5.5 22H2.3l8.2-9.4L.8 2h6.5l4.5 6.6L18.9 2zM17.8 20h1.7L6.3 4H4.5z"/></svg> Twitter</a> 
+<a href="https://www.linkedin.com/in/priyam-agarwal-698687a5/"><svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5V9h3zm-1.5-11A1.75 1.75 0 1 1 6.5 4.5 1.75 1.75 0 0 1 6.5 8zM19 19h-3v-5.5c0-2.5-3-2.3-3 0V19h-3V9h3v1.5c1.4-2.4 6-2.5 6 2.3z"/></svg> LinkedIn</a> 
+<a href="https://substack.com/@pursuitofinterestingness"><svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M3 3h18v2H3zm0 4h18v2H3zm0 4h18v11l-9-5-9 5z"/></svg> Substack</a>
+</footer>
+</body>
+</html>
