@@ -1,0 +1,13 @@
+---
+layout: default
+title: Home
+---
+<h1>Hi, I'm Priyam.</h1>
+<p>This is my little corner of the internet — a place to write, think, and keep track of ideas worth returning to.</p>
+<h2>Recent writing</h2>
+{% for post in site.posts limit:5 %}
+<p><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <small>{{ post.date | date: "%b %Y" }}</small></p>
+{% else %}
+<p>Writing will appear here soon.</p>
+{% endfor %}
+<p><a href="{{ '/writing/' | relative_url }}">All writing →</a></p>
