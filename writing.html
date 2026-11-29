@@ -4,4 +4,5 @@ title: Writing
 permalink: /writing/
 ---
 <h1>Writing</h1>
-{% for post in site.posts %}<p><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <small>{{ post.date | date: '%b %Y' }}</small></p>{% else %}<p>Writing will appear here soon.</p>{% endfor %}
+<p><a href="https://substack.com/@pursuitofinterestingness">In Pursuit of Interestingness (Substack)</a></p>
+{% for post in site.posts %}<p><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <small>{{ post.date | date: '%b %Y' }}</small></p>{% endfor %}
